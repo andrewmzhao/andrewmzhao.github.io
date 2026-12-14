@@ -33,6 +33,9 @@ section{padding:0 0 20px;margin-bottom:24px}section+section{border-top:1px solid
 .pub{padding:11px 0;display:grid;grid-template-columns:64px 1fr;gap:14px;border-bottom:1px solid #edf0f2}.pub:last-child{border:0}.yr{font-size:13px;color:#77838c}.pub-title{font-weight:600;color:#273541}.pub p{font-size:13px;color:#626e78;margin:2px 0}.timeline-row{display:grid;grid-template-columns:148px 1fr;gap:16px;margin:10px 0}.dates{font-size:13px;color:#6c7a88}.timeline-row strong{color:#273744;font-weight:600}.timeline-row p{font-size:13.5px;margin:1px 0;color:#6b7682}.project-row{margin:10px 0}.project-row strong{color:#263848}.project-row p{margin:3px 0;font-size:14px}.bottom{padding:20px 0 45px;border-top:1px solid #ddd;font-size:12px;color:#7b858f}
 @media(max-width:700px){.container{padding:0 16px}.top{grid-template-columns:1fr;gap:18px;padding:30px 0 18px}.portrait{grid-row:1;width:155px;height:176px}.nav{flex-wrap:wrap;gap:8px;justify-content:start}.nav a{padding:0 12px 0 0}.research-row{grid-template-columns:1fr;gap:12px}.figure{height:186px}.timeline-row{grid-template-columns:1fr;gap:0}.pub{grid-template-columns:45px 1fr;gap:9px}h1{font-size:28px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Compact academic 2×2 layout for original computer vision research figures */
+.cv-section{margin:28px 0 15px;padding:21px 0 6px;border-top:1px solid #e4e8ed}.cv-heading{font-size:19px;margin:0 0 7px}.cv-intro{font-size:14px;color:#657381;margin:0 0 18px;max-width:840px}.cv-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 20px}.cv-card{min-width:0;display:flex;flex-direction:column;background:#fff;border:1px solid #e1e6eb;border-radius:5px;overflow:hidden}.cv-figure{height:230px;display:flex;align-items:center;justify-content:center;padding:13px;background:#fff;border-bottom:1px solid #edf0f3}.cv-figure img{max-width:100%;max-height:100%;width:100%;height:100%;object-fit:contain;object-position:center;display:block}.cv-body{padding:15px 16px 17px;flex:1}.cv-body h4{font-size:15px;line-height:1.4;color:#253646;margin:0 0 6px}.cv-body .paper-venue{font-size:12px;line-height:1.5}.cv-body p{font-size:13px;line-height:1.55;color:#536473;margin:9px 0}.cv-body>a{font-size:13px}.cv-card:hover{border-color:#c4d5e0}@media(max-width:700px){.cv-grid{grid-template-columns:1fr;gap:15px}.cv-figure{height:210px}.cv-intro{font-size:13px}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","@id":"https://andrewmzhao.github.io/#andrew","name":"Andrew (Maozheng) Zhao","alternateName":["Andrew Maozheng Zhao","Maozheng Zhao","Andrew Zhao","Andrew M.Z. Zhao","Andrew M. Z. Zhao"],"url":"https://andrewmzhao.github.io/","image":"https://andrewmzhao.github.io/assets/profile.webp","jobTitle":"Machine Learning Engineer","worksFor":{"@type":"Organization","name":"NewsBreak"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Stony Brook University"},"email":"maozheng.zhao@gmail.com","sameAs":["https://scholar.google.com/citations?user=3wbgHbIAAAAJ","https://www.linkedin.com/in/andrew-maozheng-z-51079914a/","https://github.com/andrewmzhao"]}</script>
 </head><body><main class="container">
@@ -47,7 +50,56 @@ section{padding:0 0 20px;margin-bottom:24px}section+section{border-top:1px solid
 <div class="research-row"><a class="figure" href="https://scholar.google.com/citations?user=3wbgHbIAAAAJ"><img src="assets/tapsay.webp?v=hires-20261214" alt="Tap and Say research paper figure showing touch informed large language model text correction" loading="lazy"></a><div class="research-text"><h3>Tap&amp;Say: Touch Location-Informed LLMs for Text Correction</h3><div class="paper-venue"><span class="tag">CHI 2025</span> · Google research</div><p>Combined touch location and language context through a touch-aware attention mechanism to improve multimodal text correction on smartphones. The project explored how structured non-language information can improve language model behavior.</p><div class="paper-links"><a href="https://scholar.google.com/citations?user=3wbgHbIAAAAJ">[Publication]</a></div></div></div>
 <div class="research-row"><a class="figure" href="https://scholar.google.com/citations?user=3wbgHbIAAAAJ"><img src="assets/gaze.webp?v=hires-20261214" alt="Gaze Speedup research figure demonstrating gaze-assisted gesture typing with a VR headset" loading="lazy"></a><div class="research-text"><h3>Gaze Speedup: Eye-Gaze Assisted Gesture Typing in VR</h3><div class="paper-venue"><span class="tag">IUI 2023</span> · Meta Reality Labs research</div><p>Investigated how eye gaze and hand gestures can complement each other for more efficient text entry in virtual reality, bringing multimodal interaction research into immersive computing.</p><div class="paper-links"><a href="https://scholar.google.com/citations?user=3wbgHbIAAAAJ">[Publication]</a> <a href="https://patents.google.com/patent/US12299194B2/en">[Patent]</a></div></div></div>
 <div class="research-row"><a class="figure" href="https://scholar.google.com/citations?user=3wbgHbIAAAAJ"><img src="assets/voice.webp?v=hires-20261214" alt="Voice and Touch smartphone text editing figure with examples of multimodal correction" loading="lazy"></a><div class="research-text"><h3>Voice and Touch Based Error-Tolerant Multimodal Text Editing</h3><div class="paper-venue"><span class="tag">UIST 2021</span> · Multimodal interaction</div><p>Designed a smartphone text-editing technique combining spoken commands, touchscreen input, and language-model context to support error-tolerant interaction.</p><div class="paper-links"><a href="https://scholar.google.com/citations?user=3wbgHbIAAAAJ">[Publication]</a></div></div></div>
-<div class="research-row cv-feature"><a class="figure cv" href="#cv-papers"><img src="assets/cv-composite.webp?v=hires-20261214" alt="Three scientific figures: GAN shadow detection, multiplex pathology image analysis, and weakly supervised label super-resolution" loading="lazy"></a><div class="research-text"><h3>Computer Vision: Generative Models, Segmentation &amp; Computational Pathology</h3><div class="paper-venue"><span class="tag">ICCV 2017 · Diagnostic Pathology 2020 · arXiv 2019</span></div><p>Collaborative and doctoral research including <strong>scGAN</strong> for shadow detection, deep learning for multiplex immunohistochemistry image analysis, and <strong>label super-resolution</strong> for weakly supervised histopathology segmentation. These projects developed my foundation in visual representation learning and segmentation.</p><div class="paper-links" id="cv-papers"><a href="https://openaccess.thecvf.com/content_ICCV_2017/papers/Nguyen_Shadow_Detection_With_ICCV_2017_paper.pdf">[scGAN PDF]</a><a href="https://scholar.google.com/citations?user=3wbgHbIAAAAJ">[Pathology paper]</a><a href="https://arxiv.org/search/?query=Label+Super+Resolution+Inter+Instance+Loss&searchtype=all">[Label SR]</a></div></div></div>
+<div class="cv-section" id="cv-papers">
+  <h3 class="cv-heading">Computer Vision Research</h3>
+  <p class="cv-intro">Earlier research spanning image quality assessment, generative vision models, and computational pathology. The entries distinguish first-author work, collaborative publications, and preprints.</p>
+  <div class="cv-grid">
+    <article class="cv-card">
+      <a class="cv-figure" href="https://scholar.google.com/citations?user=3wbgHbIAAAAJ" target="_blank" rel="noopener noreferrer" aria-label="No-reference image quality assessment publication">
+        <img src="assets/cv-pcs2015.webp?v=20261214b" alt="Two charts from the PCS 2015 paper comparing spatial and spectral entropy distributions under image distortions" loading="lazy" width="1180" height="468">
+      </a>
+      <div class="cv-body">
+        <h4>No-Reference Image Quality Assessment</h4>
+        <div class="paper-venue"><span class="tag">PCS 2015</span> · <strong>First author</strong> · Peer-reviewed</div>
+        <p>Developed image-quality prediction features using phase congruency and spatial/spectral entropy to assess image distortions without reference images.</p>
+        <a href="https://scholar.google.com/citations?user=3wbgHbIAAAAJ" target="_blank" rel="noopener noreferrer">[Publication]</a>
+      </div>
+    </article>
+    <article class="cv-card">
+      <a class="cv-figure" href="https://openaccess.thecvf.com/content_ICCV_2017/papers/Nguyen_Shadow_Detection_With_ICCV_2017_paper.pdf" target="_blank" rel="noopener noreferrer" aria-label="Shadow detection with conditional GANs publication">
+        <img src="assets/cv-shadow.webp?v=20261214b" alt="scGAN paper figure showing a generator, discriminator and predicted shadow masks" loading="lazy" width="779" height="436">
+      </a>
+      <div class="cv-body">
+        <h4>Shadow Detection with Conditional GANs</h4>
+        <div class="paper-venue"><span class="tag">ICCV 2017</span> · Co-author · Peer-reviewed</div>
+        <p>Collaborative research on a conditional generative adversarial network for detecting shadows in natural images.</p>
+        <a href="https://openaccess.thecvf.com/content_ICCV_2017/papers/Nguyen_Shadow_Detection_With_ICCV_2017_paper.pdf" target="_blank" rel="noopener noreferrer">[Paper PDF]</a>
+      </div>
+    </article>
+    <article class="cv-card">
+      <a class="cv-figure" href="https://scholar.google.com/citations?user=3wbgHbIAAAAJ" target="_blank" rel="noopener noreferrer" aria-label="Deep learning for multiplex pathology image analysis">
+        <img src="assets/cv-pathology.webp?v=20261214b" alt="Multiplex immunohistochemistry paper figure displaying tissue stains and biomarker channels" loading="lazy" width="970" height="798">
+      </a>
+      <div class="cv-body">
+        <h4>Deep Learning for Pathology Images</h4>
+        <div class="paper-venue"><span class="tag">Diagnostic Pathology 2020</span> · Co-author · Peer-reviewed</div>
+        <p>Collaborative work on deep learning-based image analysis of brightfield-acquired multiplex immunohistochemistry tissue images.</p>
+        <a href="https://scholar.google.com/citations?user=3wbgHbIAAAAJ" target="_blank" rel="noopener noreferrer">[Publication]</a>
+      </div>
+    </article>
+    <article class="cv-card">
+      <a class="cv-figure" href="https://scholar.google.com/citations?user=3wbgHbIAAAAJ" target="_blank" rel="noopener noreferrer" aria-label="Label Super Resolution with Inter-Instance Loss preprint">
+        <img src="assets/cv-labelsr.webp?v=20261214b" alt="Label super-resolution paper diagram comparing pixel-level tumor segmentation with low-resolution ground truth labels" loading="lazy" width="1352" height="779">
+      </a>
+      <div class="cv-body">
+        <h4>Label Super-Resolution with Inter-Instance Loss</h4>
+        <div class="paper-venue"><span class="tag">arXiv 2019</span> · <strong>First author</strong> · Preprint</div>
+        <p>Studied weakly supervised pathology image segmentation using coarse labels and an inter-instance loss for high-resolution predictions.</p>
+        <a href="https://scholar.google.com/citations?user=3wbgHbIAAAAJ" target="_blank" rel="noopener noreferrer">[Preprint]</a>
+      </div>
+    </article>
+  </div>
+</div>
 <div class="research-row"><a class="figure" href="https://scholar.google.com/citations?user=3wbgHbIAAAAJ"><img src="assets/eyesay.webp?v=hires-20261214" alt="EyeSayCorrect paper figure showing eye-gaze and voice driven text correction" loading="lazy"></a><div class="research-text"><h3>EyeSayCorrect: Eye Gaze and Voice Based Hands-Free Text Correction</h3><div class="paper-venue"><span class="tag">IUI 2022</span> · Multimodal interaction</div><p>Studied language-aware inference over gaze and speech signals to improve hands-free text correction, connecting probabilistic modeling with human-centered interaction.</p><div class="paper-links"><a href="https://scholar.google.com/citations?user=3wbgHbIAAAAJ">[Publication]</a></div></div></div>
 </section>
 <section id="publications"><h2>Selected Publications</h2><p class="section-sub">For the complete, up-to-date list, see <a href="https://scholar.google.com/citations?user=3wbgHbIAAAAJ">Google Scholar</a>.</p>
